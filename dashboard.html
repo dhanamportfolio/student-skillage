@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Student Dashboard</title>
+        <style>
+            body {
+                background-color: #fof8ff;
+                font-family: Arial;
+                text-align: center;
+            }
+            h1 {
+                color: darkblue;
+            }
+            h2 {
+                color: blue;
+            }
+            h3 {
+                color: darkgreen;
+            }
+            .card {
+                background-color: white;
+                padding: 20px;
+                margin: 20px auto;
+                width: 300px;
+                border-radius: 10px;
+                box-shadow: 0 2px 8px gray;
+            }
+            progress {
+                width: 250px;
+                height: 20px;
+            }
+            textarea {
+                width: 250px;
+                height: 80px;
+                padding: 10px;
+                border-radius: 8px;
+                border: 1px solid gray;
+                font-size: 15px;
+            }
+            .card{
+                transition: 0.3;
+            }
+            .card:hover {
+                transform: scale(1.03);
+                box-shadow: 0 5px 15px gray;
+            }
+            button {
+                background-color: steeetblue;
+                color: white;
+                padding: 10px 20 px;
+                border: none;
+                border-radius: 6px;
+                cursor: pointer;
+            }
+            button: hover {
+                background-color: darkblue;
+            }
+            footer {
+                background-color: steelblue;
+                color: white;
+                text-align: center;
+                padding: 20px;
+                margin-top: 30px;
+            }
+            @media (max-width: 600px) {
+                .card {
+                    width: 85%;
+                    margin: 15px auto;
+                }
+                input,select,textarea {
+                    max-width: 90%;
+                }
+                h1 {
+                    font-size: 24px;
+                }
+            }
+            .card button {
+                background-color: #0056b3;
+                color: white;
+                padding: 12px 20px;
+                border: none;
+                border-radius: 8px;
+                font-weight: bold;
+                cursor: pointer;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Welcom to Student Skillage</h1>
+        <h2>Student Dashboard</h2>
+        <h3>Welcome Student!</h3>
+        <div class="card">
+            <h3>My Courses</h3>
+            <div class="card">
+                <h3>Web Development</h3>
+                <div class="card">
+                    <h3>Python Programming</h3>
+                    <div class="card">
+                        <h3>Java Programming</h3>
+                        <P>Learn Java and Object Oriented Programming.</P>
+                        <p>Duration: 3 months</p>
+                        <p>Level: Beginner</p>
+                    </div>
+                    <p>Learn Python basics and programming.</p>
+                    <p>Duration: 2 Months</p>
+                    <P>Level: Beginner</P>
+                </div>
+                <p>Learn HTML,CSS,and JavaScript.</p>
+                <p>Duration: 3 Months</p>
+                <p>Level: Beginner</p>
+            </div>
+            <label>Select a Course:</label>
+            <select id="course">
+                <option>Web Development</option>
+                <option>Python Programming</option>
+                <option>Java Programming</option>
+            </select>
+            <br><br>
+            <button onclick="enrollCourse()">Enroll Now</button>
+            <p id="enrollMessage"></p>
+
+            <div class="card">
+                <h3>My Skills</h3>
+                <div class="card">
+                    <h3>My Learning Progress</h3>
+                    <p>HTML - 80%</p>
+                    <progress value="80" max="100"></progress>
+                    <p>CSS - 60%</p>
+                    <progress value="60" max="100"></progress>
+                    <p>avaScript - 40%</p>
+                    <progress value="40%" max="100"></progress>
+                </div>
+                <div class="card">
+                    <h3>My Portfile</h3>
+                    <button onclick="editProfile()">
+                        Edit Profile
+                    </button>
+                    <p id="profileMessage"></p>
+                    <div class="card">
+    <h3>Learning Resources</h3>
+
+    <p><a href="https://www.w3schools.com/html/">HTML Tutorials</a></p>
+
+    <p><a href="https://www.w3schools.com/css/">CSS Tutorials</a></p>
+
+    <p><a href="https://www.w3schools.com/js/">JavaScript Tutorials</a></p>
+
+    <p><a href="https://www.w3schools.com/python/">Python Tutorials</a></p>
+</div>
+                    <br>
+                    <button onclick="logout()">Logout</button>
+                    <p>Student Name: Dhanam</p>
+                    <p>Department: B.Tech IT</p>
+                    <P>Year: Second Year</P>
+                </div>
+                <p>HTML</p>
+                <p>CSS</p>
+                <P>JavaScript</P>
+            </div>
+            <p>Web Development</p>
+            <p>Python Programming</p>
+            <p>Java Programming</p>
+        </div>
+        <script>
+            function enrollCourse() {
+                var course = document.getElementById("course").value;
+                document.getElementById("enrollMessage").innerHTML = course + "Enrolled Successfully!";
+            }
+            function logout() {
+                window.location.href = "login.html";
+            }
+        </script>
+        <div class="card">
+            <h3>Student Feedback</h3>
+            <input type="text" placeholder="Enter Your Name">
+            <br><br>
+            <textarea placeholder="Write Your Feedback"></textarea>
+            <br><br>
+            <button onclick="alert('Thank you for your feedback!')">
+                Submit Feedback
+            </button>
+        </div>
+        <div class="card">
+            <h3>My Certificates</h3>
+            <p>Web Development Certificate</p>
+            <button onclick="alert('Certificate Comming Soon!')">
+                View Certificate
+            </button>
+            <p>Python Proramming Certificate</p>
+            <button onclick="alert('Certificate Comming Soon')">
+                View Certificate
+            </button>
+        </div>
+        <div class="card">
+            <h3>Search Courses</h3>
+            <input type="text" id="searchCourse" placeholder="Search your coures">
+            <button onclick="searchCourses()">Search</button>
+            <p id="searchResult"></p>
+        </div>
+        <script>
+function searchCourses() {
+    var course = document.getElementById("searchCourse").value;
+
+    if (course == "") {
+        document.getElementById("searchResult").innerHTML =
+            "Please enter a course name!";
+    } else {
+        document.getElementById("searchResult").innerHTML =
+            "You searched for: " + course;
+    }
+}
+</script>
+<script>
+    function editProfile() {
+        document.getElementById("profileMessage").innerHTML = "Profile editing feature coming soon!";
+
+    }
+</script>
+<footer>
+    <h3>Student Skillage</h3>
+    <p>Learn New Skills Every Day!</p>
+    <p>© 2026 Student Skillage. All Rights Reserved.</p>
+</footer>
+    </body>
+</html>
