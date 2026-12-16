@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<head>
+    <style>
+        body{
+            background-color: lightblue;
+            text-align: center;
+            font-family: Arial;
+        }
+        h1{
+            color: darkblue;
+        }
+        p{
+            font-size: 20px;
+        }
+        button {
+            background-color: blue;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 8px;
+            border: none;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        div {
+            background-color: white;
+            padding: 20px;
+            margin: 15px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px gray;
+
+        }
+        h2 {
+            color: darkblue;
+            font-size: 28px;
+        }
+        h3{
+            color: blue;
+        }
+        nav {
+            background-clor: darkblue;
+            padding: 15px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-size: 18px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 12px 18px;
+            display: inline-block;
+            font-weight: bold;
+        }
+        nav a:hover {
+            background-color:steelblue;
+            border-radius:6px;
+        }
+        body {
+            background-color: linear-gradient(to right, #e0f7fa, #e6efa);
+            font-family: Arial, sans-serif;
+        }
+        .card {
+            background-color: white;
+            padding: 20px;
+            margin: 20px auto;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px lightgray;
+            transistion: 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+    </style>
+<title>Student Skillage</title>
+</head>
+<body>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+        <a href="#about">About</a>
+        <a href="../login.html">Login</a>
+        <a href="courses.html">Course Details</a>
+    </nav>
+<h1>Welcome to Student Skillage</h1>
+<p>Learn New Skills Every Day!</p>
+<button
+    onclick="document.getElementByID('courses').scrollntoView({
+        behavior:'smooth'})"> Enroll Now
+</button>
+<h2 id="courses">Our Courses</h2>
+<div>
+    <h3>Web Development</h3>
+    <p>Learn HTML, CSS and JavaScript.</p>
+    <button onclick="alert('You selected web Development!')">
+        Enroll Now
+    </button>
+</div>
+<div>
+    <h3>Python Programming</h3>
+    
+    <p>Learn Python from Basics.</p>
+    <button onclick="alert('You selected Python Programming!')">
+        Enroll Now
+    </button>
+</div>
+<div>
+    <h3>Java Programming</h3>
+    <p>Learn Java Programming Skills.</p>
+    <button onclick="alert('You selected Java Programming!')">
+        Enroll Now
+    </button>
+</div>
+<h2 id="skills">Our Skills</h2>
+<div>
+    <h3>HTML</h3>
+    <p>Learn Website Structure.</p>
+</div>
+<div>
+    <h3>CSS</h3>
+    <p>Learn Website Designing.</p>
+</div>
+<div>
+    <h3>JavaScript</h3>
+    <p>Learn Website Development.</p>
+</div>
+<h2 id="contact">Contact Us</h2>
+<div>
+    <p>Email:  studentskillage@gamil.com
+    </p>
+    <div>
+        <p>Phone: 9876543210</p>
+        <p>Thank you for visiting our website!</p>
+    </div>
+</div>
+<footer>
+    <p></p>
+</footer
+<div class="card">
+    <h2>Welcome to Student Skillage!</h2>
+    <p>Start your learning journey today.</p>
+    <p>Learn HTML CSS JavaScript, Python and Java.</p>
+    <button onclick="alert('Welcome to Student Skillage!')">
+        Get Started
+    </button>
+</div>
+<div class="card" id="about">
+    <h2>About Us</h2>
+    <p>Student Skillage is a learning platform for students to develop their technical skills.</p>
+    <P>Our goal is to help student learn web Development, Python and Java.</P>
+</div>
+</body>
+</html>
